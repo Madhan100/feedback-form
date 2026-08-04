@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+}
+
+.container{
+    width:350px;
+    margin:60px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+.gender{
+    margin-bottom:15px;
+}
+
+.gender input{
+    width:auto;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007BFF;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>📝 Registration Form</h2>
+
+
+<label>Name</label><form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="f03703f1-8a07-42b1-b4ab-937b49a208b0">
+<input type="text" placeholder="Enter your name" required>
+
+<label>Age</label>
+<input type="number" placeholder="Enter your age" required>
+
+<label>Gender</label>
+<div class="gender">
+<input type="radio" name="gender" required> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Others
+</div>
+
+<label>Address</label>
+<textarea rows="4" placeholder="Enter your address" required></textarea>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+<script>
+function message(){
+    alert("✅ Registration Successful!");
+    return false;
+}
+</script>
+
+</body>
+</html>
